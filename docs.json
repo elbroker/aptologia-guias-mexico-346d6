@@ -1,0 +1,11 @@
+{
+ "$schema": "https://docs.page/schema.json",
+ "name": "Guías de datos de vivienda: México (400 estudios de Aptología)",
+ "description": "400 estudios abiertos de vivienda en México (Aptología, CC BY 4.0)",
+ "social": {
+  "github": "elbroker/aptologia-guias-mexico-346d6"
+ },
+ "seo": {
+  "noindex": false
+ }
+}
