@@ -1,7 +1,7 @@
 {
  "$schema": "https://docs.page/schema.json",
- "name": "Guías de datos de vivienda: México (443 estudios de Aptología)",
- "description": "443 estudios abiertos de vivienda en México (Aptología, CC BY 4.0)",
+ "name": "Guías de datos de vivienda: Latinoamérica (509 estudios de Aptología)",
+ "description": "509 estudios abiertos de vivienda en Latinoamérica (Aptología, CC BY 4.0)",
  "social": {
   "github": "elbroker/aptologia-guias-mexico-346d6"
  },
